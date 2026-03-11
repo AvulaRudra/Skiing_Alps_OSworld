@@ -272,3 +272,5 @@ Special thanks to the following students who participated in running the re-eval
 ## You might also be interested
 
 - **OSWorld-MCP**: Benchmarking MCP Tool Invocation in Computer-Use Agents. [Website](https://osworld-mcp.github.io/)
+#   S k i i n g _ A l p s _ O S w o r l d  
+ 
